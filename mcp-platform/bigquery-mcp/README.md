@@ -1,4 +1,4 @@
-# bigquery-mcp
+# bigquery-mcp server
 
 A BigQuery MCP server built on the [MCP Toolbox for Databases](https://github.com/googleapis/genai-toolbox).
 
