@@ -14,7 +14,7 @@ FROM debian:12-slim
 
 ARG TOOLBOX_VERSION=1.6.0
 
-# ca-certificates is required for TLS to the BigQuery / Google APIs.
+# rca-certificates is required for TLS to the BigQuery / Google APIs.
 RUN apt-get update \
     && apt-get install -y --no-install-recommends ca-certificates curl \
     && curl -fsSL "https://storage.googleapis.com/mcp-toolbox-for-databases/v${TOOLBOX_VERSION}/linux/amd64/toolbox" \
