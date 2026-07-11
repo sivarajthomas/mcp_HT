@@ -6,7 +6,7 @@
 # GitHub trigger: set the build config path to "invoice-mcp/cloudbuild.yaml".
 # Manual run (from the repository root):
 #   gcloud builds submit . --config invoice-mcp/cloudbuild.yaml \
-#     --substitutions=_REGION=us-central1,_REPO=mcp-servers,_GCS_BUCKET=<bucket>
+#     --substitutions=_REGION=us-central1,_REPO=mcp-servers,_GCS_BUCKET=gcp-eds-finance-user-dev_isps_test_config_s
 
 substitutions:
   _REGION: us-central1
